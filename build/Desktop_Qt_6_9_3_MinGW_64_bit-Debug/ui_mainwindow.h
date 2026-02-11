@@ -16,6 +16,7 @@
 #include <QtWidgets/QMenu>
 #include <QtWidgets/QMenuBar>
 #include <QtWidgets/QStatusBar>
+#include <QtWidgets/QToolBar>
 #include <QtWidgets/QWidget>
 
 QT_BEGIN_NAMESPACE
@@ -30,7 +31,10 @@ public:
     QWidget *centralwidget;
     QMenuBar *menubar;
     QMenu *menu;
+    QMenu *menu_2;
+    QMenu *menu_3;
     QStatusBar *statusbar;
+    QToolBar *toolBar;
 
     void setupUi(QMainWindow *MainWindow)
     {
@@ -43,6 +47,8 @@ public:
         actionDeleteUser->setObjectName("actionDeleteUser");
         actionAddUser = new QAction(MainWindow);
         actionAddUser->setObjectName("actionAddUser");
+        QIcon icon(QIcon::fromTheme(QIcon::ThemeIcon::ContactNew));
+        actionAddUser->setIcon(icon);
         actionExit = new QAction(MainWindow);
         actionExit->setObjectName("actionExit");
         centralwidget = new QWidget(MainWindow);
@@ -53,17 +59,27 @@ public:
         menubar->setGeometry(QRect(0, 0, 800, 25));
         menu = new QMenu(menubar);
         menu->setObjectName("menu");
+        menu_2 = new QMenu(menubar);
+        menu_2->setObjectName("menu_2");
+        menu_3 = new QMenu(menubar);
+        menu_3->setObjectName("menu_3");
         MainWindow->setMenuBar(menubar);
         statusbar = new QStatusBar(MainWindow);
         statusbar->setObjectName("statusbar");
         MainWindow->setStatusBar(statusbar);
+        toolBar = new QToolBar(MainWindow);
+        toolBar->setObjectName("toolBar");
+        MainWindow->addToolBar(Qt::ToolBarArea::TopToolBarArea, toolBar);
 
         menubar->addAction(menu->menuAction());
+        menubar->addAction(menu_2->menuAction());
+        menubar->addAction(menu_3->menuAction());
         menu->addAction(actionAddUser);
         menu->addAction(actionEditUser);
         menu->addAction(actionDeleteUser);
         menu->addSeparator();
         menu->addAction(actionExit);
+        toolBar->addAction(actionAddUser);
 
         retranslateUi(MainWindow);
 
@@ -81,6 +97,9 @@ public:
 #endif // QT_CONFIG(shortcut)
         actionExit->setText(QCoreApplication::translate("MainWindow", "\320\222\321\213\321\205\320\276\320\264", nullptr));
         menu->setTitle(QCoreApplication::translate("MainWindow", "\320\244\320\260\320\271\320\273", nullptr));
+        menu_2->setTitle(QCoreApplication::translate("MainWindow", "\320\235\320\260\321\201\321\202\321\200\320\276\320\271\320\272\320\270", nullptr));
+        menu_3->setTitle(QCoreApplication::translate("MainWindow", "\320\241\320\277\321\200\320\260\320\262\320\272\320\260", nullptr));
+        toolBar->setWindowTitle(QCoreApplication::translate("MainWindow", "toolBar", nullptr));
     } // retranslateUi
 
 };
