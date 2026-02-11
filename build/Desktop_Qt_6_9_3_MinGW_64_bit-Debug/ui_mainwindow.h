@@ -11,6 +11,7 @@
 
 #include <QtCore/QVariant>
 #include <QtGui/QAction>
+#include <QtGui/QIcon>
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QMenu>
@@ -41,14 +42,26 @@ public:
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName("MainWindow");
         MainWindow->resize(800, 600);
+        QIcon icon;
+        icon.addFile(QString::fromUtf8(":/media/img/form.ico"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
+        MainWindow->setWindowIcon(icon);
         actionEditUser = new QAction(MainWindow);
         actionEditUser->setObjectName("actionEditUser");
+        actionEditUser->setEnabled(false);
+        QIcon icon1;
+        icon1.addFile(QString::fromUtf8(":/media/img/edit_user_2.ico"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
+        actionEditUser->setIcon(icon1);
         actionDeleteUser = new QAction(MainWindow);
         actionDeleteUser->setObjectName("actionDeleteUser");
+        actionDeleteUser->setEnabled(false);
+        QIcon icon2;
+        icon2.addFile(QString::fromUtf8(":/media/img/delete_user.ico"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
+        actionDeleteUser->setIcon(icon2);
         actionAddUser = new QAction(MainWindow);
         actionAddUser->setObjectName("actionAddUser");
-        QIcon icon(QIcon::fromTheme(QIcon::ThemeIcon::ContactNew));
-        actionAddUser->setIcon(icon);
+        QIcon icon3;
+        icon3.addFile(QString::fromUtf8(":/media/img/add_user.ico"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
+        actionAddUser->setIcon(icon3);
         actionExit = new QAction(MainWindow);
         actionExit->setObjectName("actionExit");
         centralwidget = new QWidget(MainWindow);
@@ -75,11 +88,13 @@ public:
         menubar->addAction(menu_2->menuAction());
         menubar->addAction(menu_3->menuAction());
         menu->addAction(actionAddUser);
-        menu->addAction(actionEditUser);
         menu->addAction(actionDeleteUser);
+        menu->addAction(actionEditUser);
         menu->addSeparator();
         menu->addAction(actionExit);
         toolBar->addAction(actionAddUser);
+        toolBar->addAction(actionDeleteUser);
+        toolBar->addAction(actionEditUser);
 
         retranslateUi(MainWindow);
 

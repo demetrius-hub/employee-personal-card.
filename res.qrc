@@ -1,3 +1,9 @@
 <RCC>
-    <qresource prefix="/img"/>
+    <qresource prefix="/media">
+        <file>img/form.ico</file>
+        <file>img/add_user.ico</file>
+        <file>img/delete_user.ico</file>
+        <file>img/edit_user.ico</file>
+        <file>img/edit_user_2.ico</file>
+    </qresource>
 </RCC>

@@ -13,6 +13,10 @@
   <property name="windowTitle">
    <string>EPC - личная карточка сотрудника</string>
   </property>
+  <property name="windowIcon">
+   <iconset resource="res.qrc">
+    <normaloff>:/media/img/form.ico</normaloff>:/media/img/form.ico</iconset>
+  </property>
   <widget class="QWidget" name="centralwidget"/>
   <widget class="QMenuBar" name="menubar">
    <property name="geometry">
@@ -28,8 +32,8 @@
      <string>Файл</string>
     </property>
     <addaction name="actionAddUser"/>
-    <addaction name="actionEditUser"/>
     <addaction name="actionDeleteUser"/>
+    <addaction name="actionEditUser"/>
     <addaction name="separator"/>
     <addaction name="actionExit"/>
    </widget>
@@ -59,20 +63,37 @@
     <bool>false</bool>
    </attribute>
    <addaction name="actionAddUser"/>
+   <addaction name="actionDeleteUser"/>
+   <addaction name="actionEditUser"/>
   </widget>
   <action name="actionEditUser">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/media/img/edit_user_2.ico</normaloff>:/media/img/edit_user_2.ico</iconset>
+   </property>
    <property name="text">
     <string>Изменить данные пользователя</string>
    </property>
   </action>
   <action name="actionDeleteUser">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/media/img/delete_user.ico</normaloff>:/media/img/delete_user.ico</iconset>
+   </property>
    <property name="text">
     <string>Удалить пользователя</string>
    </property>
   </action>
   <action name="actionAddUser">
    <property name="icon">
-    <iconset theme="QIcon::ThemeIcon::ContactNew"/>
+    <iconset resource="res.qrc">
+     <normaloff>:/media/img/add_user.ico</normaloff>:/media/img/add_user.ico</iconset>
    </property>
    <property name="text">
     <string>Добавить нового пользователя</string>
@@ -87,6 +108,8 @@
    </property>
   </action>
  </widget>
- <resources/>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
  <connections/>
 </ui>
