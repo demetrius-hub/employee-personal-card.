@@ -2,6 +2,9 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QSqlDatabase>
+#include <QSqlQuery>
+#include <QDebug>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -22,5 +25,8 @@ private slots:
 
 private:
     Ui::MainWindow *ui;
+
+    QSqlDatabase db;
+    QSqlQuery *query;
 };
 #endif // MAINWINDOW_H
