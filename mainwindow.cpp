@@ -32,8 +32,16 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
+// Закрыть приложение.
 void MainWindow::on_actionExit_triggered()
 {
     QApplication::quit();
+}
+
+// Показать диалоговое окно "Добавить нового пользователя"
+void MainWindow::on_actionAddUser_triggered()
+{
+    dialogAddNewUser = new addNewUser(this);
+    dialogAddNewUser->exec();
 }
 

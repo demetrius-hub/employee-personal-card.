@@ -6,6 +6,7 @@
 #include <QSqlQuery>
 #include <QDebug>
 #include <QSqlTableModel>
+#include <addnewuser.h>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -24,11 +25,15 @@ public:
 private slots:
     void on_actionExit_triggered();
 
+    void on_actionAddUser_triggered();
+
 private:
     Ui::MainWindow *ui;
 
     QSqlDatabase db;
     QSqlQuery *query;
     QSqlTableModel *model;
+
+    addNewUser *dialogAddNewUser;
 };
 #endif // MAINWINDOW_H
