@@ -13,11 +13,14 @@
 #include <QtGui/QAction>
 #include <QtGui/QIcon>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QHeaderView>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QMenu>
 #include <QtWidgets/QMenuBar>
 #include <QtWidgets/QStatusBar>
+#include <QtWidgets/QTableView>
 #include <QtWidgets/QToolBar>
+#include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
 
 QT_BEGIN_NAMESPACE
@@ -30,6 +33,8 @@ public:
     QAction *actionAddUser;
     QAction *actionExit;
     QWidget *centralwidget;
+    QVBoxLayout *verticalLayout;
+    QTableView *tblVwMain;
     QMenuBar *menubar;
     QMenu *menu;
     QMenu *menu_2;
@@ -67,6 +72,19 @@ public:
         actionExit->setObjectName("actionExit");
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName("centralwidget");
+        verticalLayout = new QVBoxLayout(centralwidget);
+        verticalLayout->setObjectName("verticalLayout");
+        tblVwMain = new QTableView(centralwidget);
+        tblVwMain->setObjectName("tblVwMain");
+        tblVwMain->setEnabled(true);
+        tblVwMain->setContextMenuPolicy(Qt::ContextMenuPolicy::CustomContextMenu);
+        tblVwMain->setEditTriggers(QAbstractItemView::EditTrigger::NoEditTriggers);
+        tblVwMain->setWordWrap(true);
+        tblVwMain->horizontalHeader()->setStretchLastSection(false);
+        tblVwMain->verticalHeader()->setStretchLastSection(false);
+
+        verticalLayout->addWidget(tblVwMain);
+
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName("menubar");

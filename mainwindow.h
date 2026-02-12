@@ -5,6 +5,7 @@
 #include <QSqlDatabase>
 #include <QSqlQuery>
 #include <QDebug>
+#include <QSqlTableModel>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -28,5 +29,6 @@ private:
 
     QSqlDatabase db;
     QSqlQuery *query;
+    QSqlTableModel *model;
 };
 #endif // MAINWINDOW_H
