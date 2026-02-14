@@ -27,28 +27,28 @@
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
-    <widget class="QLineEdit" name="lineEdit">
+    <widget class="QLineEdit" name="lnEdtFullname">
      <property name="placeholderText">
       <string>ФИО</string>
      </property>
     </widget>
    </item>
    <item>
-    <widget class="QLineEdit" name="lineEdit_2">
+    <widget class="QLineEdit" name="lnEdtEmail">
      <property name="placeholderText">
       <string>Email</string>
      </property>
     </widget>
    </item>
    <item>
-    <widget class="QLineEdit" name="lineEdit_3">
+    <widget class="QLineEdit" name="lnEdtPost">
      <property name="placeholderText">
       <string>Должность</string>
      </property>
     </widget>
    </item>
    <item>
-    <widget class="QCheckBox" name="checkBox">
+    <widget class="QCheckBox" name="chckBxHired">
      <property name="maximumSize">
       <size>
        <width>596</width>
@@ -63,7 +63,7 @@
    <item>
     <layout class="QHBoxLayout" name="horizontalLayout_2">
      <item>
-      <widget class="QLabel" name="label">
+      <widget class="QLabel" name="lblDateEmployment">
        <property name="enabled">
         <bool>false</bool>
        </property>
@@ -91,14 +91,14 @@
    <item>
     <layout class="QHBoxLayout" name="horizontalLayout">
      <item>
-      <widget class="QPushButton" name="pushButton_2">
+      <widget class="QPushButton" name="pshBttnClrFrmAddNewUser">
        <property name="text">
         <string>Очистить</string>
        </property>
       </widget>
      </item>
      <item>
-      <widget class="QPushButton" name="pushButton">
+      <widget class="QPushButton" name="pshBttnFrmAddNewUser">
        <property name="text">
         <string>Добавить</string>
        </property>

@@ -15,6 +15,9 @@ public:
     explicit addNewUser(QWidget *parent = nullptr);
     ~addNewUser();
 
+private slots:
+    void on_pshBttnClrFrmAddNewUser_clicked();
+
 private:
     Ui::addNewUser *ui;
 };

@@ -27,17 +27,17 @@ class Ui_addNewUser
 {
 public:
     QVBoxLayout *verticalLayout;
-    QLineEdit *lineEdit;
-    QLineEdit *lineEdit_2;
-    QLineEdit *lineEdit_3;
-    QCheckBox *checkBox;
+    QLineEdit *lnEdtFullname;
+    QLineEdit *lnEdtEmail;
+    QLineEdit *lnEdtPost;
+    QCheckBox *chckBxHired;
     QHBoxLayout *horizontalLayout_2;
-    QLabel *label;
+    QLabel *lblDateEmployment;
     QDateEdit *dateEdit;
     QFrame *line;
     QHBoxLayout *horizontalLayout;
-    QPushButton *pushButton_2;
-    QPushButton *pushButton;
+    QPushButton *pshBttnClrFrmAddNewUser;
+    QPushButton *pshBttnFrmAddNewUser;
 
     void setupUi(QDialog *addNewUser)
     {
@@ -48,34 +48,34 @@ public:
         addNewUser->setMaximumSize(QSize(400, 263));
         verticalLayout = new QVBoxLayout(addNewUser);
         verticalLayout->setObjectName("verticalLayout");
-        lineEdit = new QLineEdit(addNewUser);
-        lineEdit->setObjectName("lineEdit");
+        lnEdtFullname = new QLineEdit(addNewUser);
+        lnEdtFullname->setObjectName("lnEdtFullname");
 
-        verticalLayout->addWidget(lineEdit);
+        verticalLayout->addWidget(lnEdtFullname);
 
-        lineEdit_2 = new QLineEdit(addNewUser);
-        lineEdit_2->setObjectName("lineEdit_2");
+        lnEdtEmail = new QLineEdit(addNewUser);
+        lnEdtEmail->setObjectName("lnEdtEmail");
 
-        verticalLayout->addWidget(lineEdit_2);
+        verticalLayout->addWidget(lnEdtEmail);
 
-        lineEdit_3 = new QLineEdit(addNewUser);
-        lineEdit_3->setObjectName("lineEdit_3");
+        lnEdtPost = new QLineEdit(addNewUser);
+        lnEdtPost->setObjectName("lnEdtPost");
 
-        verticalLayout->addWidget(lineEdit_3);
+        verticalLayout->addWidget(lnEdtPost);
 
-        checkBox = new QCheckBox(addNewUser);
-        checkBox->setObjectName("checkBox");
-        checkBox->setMaximumSize(QSize(596, 25));
+        chckBxHired = new QCheckBox(addNewUser);
+        chckBxHired->setObjectName("chckBxHired");
+        chckBxHired->setMaximumSize(QSize(596, 25));
 
-        verticalLayout->addWidget(checkBox);
+        verticalLayout->addWidget(chckBxHired);
 
         horizontalLayout_2 = new QHBoxLayout();
         horizontalLayout_2->setObjectName("horizontalLayout_2");
-        label = new QLabel(addNewUser);
-        label->setObjectName("label");
-        label->setEnabled(false);
+        lblDateEmployment = new QLabel(addNewUser);
+        lblDateEmployment->setObjectName("lblDateEmployment");
+        lblDateEmployment->setEnabled(false);
 
-        horizontalLayout_2->addWidget(label);
+        horizontalLayout_2->addWidget(lblDateEmployment);
 
         dateEdit = new QDateEdit(addNewUser);
         dateEdit->setObjectName("dateEdit");
@@ -95,15 +95,15 @@ public:
 
         horizontalLayout = new QHBoxLayout();
         horizontalLayout->setObjectName("horizontalLayout");
-        pushButton_2 = new QPushButton(addNewUser);
-        pushButton_2->setObjectName("pushButton_2");
+        pshBttnClrFrmAddNewUser = new QPushButton(addNewUser);
+        pshBttnClrFrmAddNewUser->setObjectName("pshBttnClrFrmAddNewUser");
 
-        horizontalLayout->addWidget(pushButton_2);
+        horizontalLayout->addWidget(pshBttnClrFrmAddNewUser);
 
-        pushButton = new QPushButton(addNewUser);
-        pushButton->setObjectName("pushButton");
+        pshBttnFrmAddNewUser = new QPushButton(addNewUser);
+        pshBttnFrmAddNewUser->setObjectName("pshBttnFrmAddNewUser");
 
-        horizontalLayout->addWidget(pushButton);
+        horizontalLayout->addWidget(pshBttnFrmAddNewUser);
 
 
         verticalLayout->addLayout(horizontalLayout);
@@ -117,13 +117,13 @@ public:
     void retranslateUi(QDialog *addNewUser)
     {
         addNewUser->setWindowTitle(QCoreApplication::translate("addNewUser", "\320\244\320\276\321\200\320\274\320\260 \320\264\320\276\320\261\320\260\320\262\320\273\320\265\320\275\320\270\321\217 \320\275\320\276\320\262\320\276\320\263\320\276 \320\277\320\276\320\273\321\214\320\267\320\276\320\262\320\260\321\202\320\265\320\273\321\217", nullptr));
-        lineEdit->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\244\320\230\320\236", nullptr));
-        lineEdit_2->setPlaceholderText(QCoreApplication::translate("addNewUser", "Email", nullptr));
-        lineEdit_3->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\273\320\266\320\275\320\276\321\201\321\202\321\214", nullptr));
-        checkBox->setText(QCoreApplication::translate("addNewUser", "\320\237\321\200\320\270\320\275\321\217\321\202 \320\275\320\260 \321\200\320\260\320\261\320\276\321\202\321\203", nullptr));
-        label->setText(QCoreApplication::translate("addNewUser", "\320\224\320\260\321\202\320\260 \321\202\321\200\321\203\320\264\320\276\321\203\321\201\321\202\321\200\320\276\320\271\321\201\321\202\320\262\320\260:", nullptr));
-        pushButton_2->setText(QCoreApplication::translate("addNewUser", "\320\236\321\207\320\270\321\201\321\202\320\270\321\202\321\214", nullptr));
-        pushButton->setText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\261\320\260\320\262\320\270\321\202\321\214", nullptr));
+        lnEdtFullname->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\244\320\230\320\236", nullptr));
+        lnEdtEmail->setPlaceholderText(QCoreApplication::translate("addNewUser", "Email", nullptr));
+        lnEdtPost->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\273\320\266\320\275\320\276\321\201\321\202\321\214", nullptr));
+        chckBxHired->setText(QCoreApplication::translate("addNewUser", "\320\237\321\200\320\270\320\275\321\217\321\202 \320\275\320\260 \321\200\320\260\320\261\320\276\321\202\321\203", nullptr));
+        lblDateEmployment->setText(QCoreApplication::translate("addNewUser", "\320\224\320\260\321\202\320\260 \321\202\321\200\321\203\320\264\320\276\321\203\321\201\321\202\321\200\320\276\320\271\321\201\321\202\320\262\320\260:", nullptr));
+        pshBttnClrFrmAddNewUser->setText(QCoreApplication::translate("addNewUser", "\320\236\321\207\320\270\321\201\321\202\320\270\321\202\321\214", nullptr));
+        pshBttnFrmAddNewUser->setText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\261\320\260\320\262\320\270\321\202\321\214", nullptr));
     } // retranslateUi
 
 };
