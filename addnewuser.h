@@ -2,6 +2,7 @@
 #define ADDNEWUSER_H
 
 #include <QDialog>
+#include <QSqlQuery>
 
 namespace Ui {
 class addNewUser;
@@ -24,6 +25,8 @@ private slots:
 
 private:
     Ui::addNewUser *ui;
+
+    QSqlQuery *queryAdd;
 };
 
 #endif // ADDNEWUSER_H

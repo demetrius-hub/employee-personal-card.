@@ -100,6 +100,7 @@ public:
         horizontalLayout->setObjectName("horizontalLayout");
         pshBttnClrFrmAddNewUser = new QPushButton(addNewUser);
         pshBttnClrFrmAddNewUser->setObjectName("pshBttnClrFrmAddNewUser");
+        pshBttnClrFrmAddNewUser->setFocusPolicy(Qt::FocusPolicy::NoFocus);
 
         horizontalLayout->addWidget(pshBttnClrFrmAddNewUser);
 

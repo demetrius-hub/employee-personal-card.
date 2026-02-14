@@ -1,12 +1,15 @@
 #include "addnewuser.h"
 #include "ui_addnewuser.h"
 #include <QMessageBox>
+#include <QDate>
 
 addNewUser::addNewUser(QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::addNewUser)
 {
     ui->setupUi(this);
+
+    queryAdd = new QSqlQuery("db"); // Инициализация запроса.
 }
 
 addNewUser::~addNewUser()
@@ -46,5 +49,23 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
         QMessageBox::warning(this, "Внимание!", "Поле 'Email' не должно быть пустым!");
     else if (ui->lnEdtPost->text() == "")
         QMessageBox::warning(this, "Внимание!", "Поле 'Должность' не должно быть пустым!");
+    else {
+        QString
+            fullName = ui->lnEdtFullname->text(),
+            emailEd = ui->lnEdtEmail->text(),
+            postEd = ui->lnEdtPost->text(),
+            dateString = "",
+            status = "0";
+
+        if (ui->chckBxHired->isChecked()) {
+            status = "1";
+            QDate getDate = ui->dtEdtEployment->date();
+            dateString = getDate.toString("dd-MM-yyyy");
+        }
+
+        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `email`, `pass`, `post`, `date_employment`, `status`) VALUES (NULL, '" + fullName + "', '" + emailEd + "', '', '" + postEd + "', '" + dateString + "', " + status + ")");
+
+        addNewUser::close();
+    }
 }
 
