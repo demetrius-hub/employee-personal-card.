@@ -33,7 +33,7 @@ public:
     QCheckBox *chckBxHired;
     QHBoxLayout *horizontalLayout_2;
     QLabel *lblDateEmployment;
-    QDateEdit *dateEdit;
+    QDateEdit *dtEdtEployment;
     QFrame *line;
     QHBoxLayout *horizontalLayout;
     QPushButton *pshBttnClrFrmAddNewUser;
@@ -77,11 +77,11 @@ public:
 
         horizontalLayout_2->addWidget(lblDateEmployment);
 
-        dateEdit = new QDateEdit(addNewUser);
-        dateEdit->setObjectName("dateEdit");
-        dateEdit->setEnabled(false);
+        dtEdtEployment = new QDateEdit(addNewUser);
+        dtEdtEployment->setObjectName("dtEdtEployment");
+        dtEdtEployment->setEnabled(false);
 
-        horizontalLayout_2->addWidget(dateEdit);
+        horizontalLayout_2->addWidget(dtEdtEployment);
 
 
         verticalLayout->addLayout(horizontalLayout_2);
