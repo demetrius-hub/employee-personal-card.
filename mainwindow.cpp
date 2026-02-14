@@ -17,8 +17,6 @@ MainWindow::MainWindow(QWidget *parent)
 
     query = new QSqlQuery("db"); // Инициализация запроса.
 
-    // query->exec("INSERT INTO `users` (`id`, `full_name`, `email`, `pass`, `date_employment`, `status`) VALUES (NULL, 'Dimochka', 'dimon@pokemon.ru', 'LDfh#H*#', 'Первый хаккер на деревне', '25.01.2026', 1)");
-
     // Передача данных в QTableView.
     model = new QSqlTableModel(this, db);
     model->setTable("users");

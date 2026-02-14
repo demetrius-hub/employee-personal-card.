@@ -50,16 +50,19 @@ public:
         verticalLayout->setObjectName("verticalLayout");
         lnEdtFullname = new QLineEdit(addNewUser);
         lnEdtFullname->setObjectName("lnEdtFullname");
+        lnEdtFullname->setMaxLength(64);
 
         verticalLayout->addWidget(lnEdtFullname);
 
         lnEdtEmail = new QLineEdit(addNewUser);
         lnEdtEmail->setObjectName("lnEdtEmail");
+        lnEdtEmail->setMaxLength(64);
 
         verticalLayout->addWidget(lnEdtEmail);
 
         lnEdtPost = new QLineEdit(addNewUser);
         lnEdtPost->setObjectName("lnEdtPost");
+        lnEdtPost->setMaxLength(64);
 
         verticalLayout->addWidget(lnEdtPost);
 

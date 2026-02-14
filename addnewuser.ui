@@ -28,6 +28,9 @@
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
     <widget class="QLineEdit" name="lnEdtFullname">
+     <property name="maxLength">
+      <number>64</number>
+     </property>
      <property name="placeholderText">
       <string>ФИО</string>
      </property>
@@ -35,6 +38,9 @@
    </item>
    <item>
     <widget class="QLineEdit" name="lnEdtEmail">
+     <property name="maxLength">
+      <number>64</number>
+     </property>
      <property name="placeholderText">
       <string>Email</string>
      </property>
@@ -42,6 +48,9 @@
    </item>
    <item>
     <widget class="QLineEdit" name="lnEdtPost">
+     <property name="maxLength">
+      <number>64</number>
+     </property>
      <property name="placeholderText">
       <string>Должность</string>
      </property>

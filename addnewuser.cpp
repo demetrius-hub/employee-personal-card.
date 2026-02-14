@@ -1,5 +1,6 @@
 #include "addnewuser.h"
 #include "ui_addnewuser.h"
+#include <QMessageBox>
 
 addNewUser::addNewUser(QWidget *parent)
     : QDialog(parent)
@@ -23,7 +24,7 @@ void addNewUser::on_pshBttnClrFrmAddNewUser_clicked()
 }
 
 // Установка галочки "Принят на работу" и соответствующая активация виджета даты трудоустройства.
-void addNewUser::on_chckBxHired_stateChanged(int arg1)
+void addNewUser::on_chckBxHired_stateChanged()
 {
     if (ui->chckBxHired->isChecked()) {
         ui->dtEdtEployment->setEnabled(true);
@@ -33,5 +34,17 @@ void addNewUser::on_chckBxHired_stateChanged(int arg1)
         ui->dtEdtEployment->setEnabled(false);
         ui->lblDateEmployment->setEnabled(false);
     }
+}
+
+// Кнопка добавления нового пользователя.
+void addNewUser::on_pshBttnFrmAddNewUser_clicked()
+{
+    // Валидация формы.
+    if (ui->lnEdtFullname->text() == "")
+        QMessageBox::warning(this, "Внимание!", "Поле 'ФИО' не должно быть пустым!");
+    else if (ui->lnEdtEmail->text() == "")
+        QMessageBox::warning(this, "Внимание!", "Поле 'Email' не должно быть пустым!");
+    else if (ui->lnEdtPost->text() == "")
+        QMessageBox::warning(this, "Внимание!", "Поле 'Должность' не должно быть пустым!");
 }
 

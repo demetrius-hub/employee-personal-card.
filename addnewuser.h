@@ -18,7 +18,9 @@ public:
 private slots:
     void on_pshBttnClrFrmAddNewUser_clicked();
 
-    void on_chckBxHired_stateChanged(int arg1);
+    void on_chckBxHired_stateChanged();
+
+    void on_pshBttnFrmAddNewUser_clicked();
 
 private:
     Ui::addNewUser *ui;
