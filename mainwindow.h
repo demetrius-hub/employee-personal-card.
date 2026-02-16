@@ -27,6 +27,8 @@ private slots:
 
     void on_actionAddUser_triggered();
 
+    void on_actionReloadTable_triggered();
+
 private:
     Ui::MainWindow *ui;
 

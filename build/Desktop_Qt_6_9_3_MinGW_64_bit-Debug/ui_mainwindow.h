@@ -32,6 +32,7 @@ public:
     QAction *actionDeleteUser;
     QAction *actionAddUser;
     QAction *actionExit;
+    QAction *actionReloadTable;
     QWidget *centralwidget;
     QVBoxLayout *verticalLayout;
     QTableView *tblVwMain;
@@ -70,6 +71,11 @@ public:
         actionAddUser->setIcon(icon3);
         actionExit = new QAction(MainWindow);
         actionExit->setObjectName("actionExit");
+        actionReloadTable = new QAction(MainWindow);
+        actionReloadTable->setObjectName("actionReloadTable");
+        QIcon icon4;
+        icon4.addFile(QString::fromUtf8(":/media/img/refresh.ico"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
+        actionReloadTable->setIcon(icon4);
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName("centralwidget");
         verticalLayout = new QVBoxLayout(centralwidget);
@@ -109,11 +115,13 @@ public:
         menu->addAction(actionAddUser);
         menu->addAction(actionDeleteUser);
         menu->addAction(actionEditUser);
+        menu->addAction(actionReloadTable);
         menu->addSeparator();
         menu->addAction(actionExit);
         toolBar->addAction(actionAddUser);
         toolBar->addAction(actionDeleteUser);
         toolBar->addAction(actionEditUser);
+        toolBar->addAction(actionReloadTable);
 
         retranslateUi(MainWindow);
 
@@ -130,6 +138,10 @@ public:
         actionAddUser->setShortcut(QCoreApplication::translate("MainWindow", "Ctrl+Alt+A", nullptr));
 #endif // QT_CONFIG(shortcut)
         actionExit->setText(QCoreApplication::translate("MainWindow", "\320\222\321\213\321\205\320\276\320\264", nullptr));
+        actionReloadTable->setText(QCoreApplication::translate("MainWindow", "\320\236\320\261\320\275\320\276\320\262\320\270\321\202\321\214 \321\202\320\260\320\261\320\273\320\270\321\206\321\203", nullptr));
+#if QT_CONFIG(shortcut)
+        actionReloadTable->setShortcut(QCoreApplication::translate("MainWindow", "Ctrl+Alt+R", nullptr));
+#endif // QT_CONFIG(shortcut)
         menu->setTitle(QCoreApplication::translate("MainWindow", "\320\244\320\260\320\271\320\273", nullptr));
         menu_2->setTitle(QCoreApplication::translate("MainWindow", "\320\235\320\260\321\201\321\202\321\200\320\276\320\271\320\272\320\270", nullptr));
         menu_3->setTitle(QCoreApplication::translate("MainWindow", "\320\241\320\277\321\200\320\260\320\262\320\272\320\260", nullptr));

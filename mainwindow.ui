@@ -65,6 +65,7 @@
     <addaction name="actionAddUser"/>
     <addaction name="actionDeleteUser"/>
     <addaction name="actionEditUser"/>
+    <addaction name="actionReloadTable"/>
     <addaction name="separator"/>
     <addaction name="actionExit"/>
    </widget>
@@ -96,6 +97,7 @@
    <addaction name="actionAddUser"/>
    <addaction name="actionDeleteUser"/>
    <addaction name="actionEditUser"/>
+   <addaction name="actionReloadTable"/>
   </widget>
   <action name="actionEditUser">
    <property name="enabled">
@@ -136,6 +138,18 @@
   <action name="actionExit">
    <property name="text">
     <string>Выход</string>
+   </property>
+  </action>
+  <action name="actionReloadTable">
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/media/img/refresh.ico</normaloff>:/media/img/refresh.ico</iconset>
+   </property>
+   <property name="text">
+    <string>Обновить таблицу</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+Alt+R</string>
    </property>
   </action>
  </widget>

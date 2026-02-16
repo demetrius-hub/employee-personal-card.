@@ -36,10 +36,20 @@ void MainWindow::on_actionExit_triggered()
     QApplication::quit();
 }
 
-// Показать диалоговое окно "Добавить нового пользователя"
+// Показать диалоговое окно "Добавить нового пользователя".
 void MainWindow::on_actionAddUser_triggered()
 {
     dialogAddNewUser = new addNewUser(this);
     dialogAddNewUser->exec();
+}
+
+// Обновить таблицу.
+void MainWindow::on_actionReloadTable_triggered()
+{
+    model = new QSqlTableModel(this, db);
+    model->setTable("users");
+    model->select();
+
+    ui->tblVwMain->setModel(model);
 }
 

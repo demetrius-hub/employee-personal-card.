@@ -110,8 +110,8 @@ compiler_rcc_clean:
 	-$(DEL_FILE) debug\qrc_res.cpp
 debug/qrc_res.cpp: ../../res.qrc \
 		../../../../Qt/6.9.3/mingw_64/bin/rcc.exe \
-		../../img/edit_user.ico \
 		../../img/form.ico \
+		../../img/refresh.ico \
 		../../img/edit_user_2.ico \
 		../../img/delete_user.ico \
 		../../img/add_user.ico
@@ -325,6 +325,13 @@ debug/moc_addnewuser.cpp: ../../addnewuser.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qinputmethod.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qlocale.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qguiapplication_platform.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/QSqlQuery \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qsqlquery.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qtsqlglobal.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qtsql-config.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qtsqlexports.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qsqldatabase.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qmetaobject.h \
 		debug/moc_predefs.h \
 		../../../../Qt/6.9.3/mingw_64/bin/moc.exe
 	C:\Qt\6.9.3\mingw_64\bin\moc.exe $(DEFINES) --include C:/CppQt/EPC/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/debug/moc_predefs.h -IC:/Qt/6.9.3/mingw_64/mkspecs/win32-g++ -IC:/CppQt/EPC -IC:/Qt/6.9.3/mingw_64/include -IC:/Qt/6.9.3/mingw_64/include/QtWidgets -IC:/Qt/6.9.3/mingw_64/include/QtGui -IC:/Qt/6.9.3/mingw_64/include/QtSql -IC:/Qt/6.9.3/mingw_64/include/QtCore -I. -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++ -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32 -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed -IC:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include ..\..\addnewuser.h -o debug\moc_addnewuser.cpp
@@ -775,7 +782,52 @@ debug/addnewuser.o: ../../addnewuser.cpp ../../addnewuser.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qinputmethod.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qlocale.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qguiapplication_platform.h \
-		ui_addnewuser.h
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/QSqlQuery \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qsqlquery.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qtsqlglobal.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qtsql-config.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qtsqlexports.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtSql/qsqldatabase.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qmetaobject.h \
+		ui_addnewuser.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/QVariant \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QApplication \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qapplication.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QCheckBox \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qcheckbox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractbutton.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QDateEdit \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qdatetimeedit.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qtimezone.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qdatetime.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qcalendar.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qvalidator.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qregularexpression.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QFrame \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qframe.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QHBoxLayout \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qboxlayout.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlayout.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlayoutitem.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qgridlayout.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QLabel \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlabel.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qpicture.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextdocument.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QLineEdit \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlineedit.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextcursor.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextformat.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qpen.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextoption.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QPushButton \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qpushbutton.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QVBoxLayout \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QMessageBox \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qmessagebox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/QDate
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o debug\addnewuser.o ..\..\addnewuser.cpp
 
 debug/main.o: ../../main.cpp ../../mainwindow.h \
