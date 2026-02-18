@@ -1,5 +1,6 @@
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
+#include <QMessageBox>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -51,5 +52,34 @@ void MainWindow::on_actionReloadTable_triggered()
     model->select();
 
     ui->tblVwMain->setModel(model);
+}
+
+// Получаем выделенную строку.
+void MainWindow::on_tblVwMain_clicked(const QModelIndex &index)
+{
+    ui->actionDeleteUser->setEnabled(true);
+    row = index.row();
+}
+
+// Удаление выбранной строки(выбранного пользователя) из БД.
+void MainWindow::on_actionDeleteUser_triggered()
+{
+    if (row) {
+        model->removeRow(row);
+
+        model = new QSqlTableModel(this, db);
+        model->setTable("users");
+        model->select();
+
+        ui->tblVwMain->setModel(model);
+
+        row = 0;
+
+        ui->actionDeleteUser->setEnabled(false);
+    }
+    else {
+        ui->actionDeleteUser->setEnabled(false);
+        QMessageBox::warning(this, "Внимание!", "Сначала выберите в таблице пользователя, которого собираетесь удалить.");
+    }
 }
 

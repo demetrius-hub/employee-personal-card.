@@ -29,6 +29,10 @@ private slots:
 
     void on_actionReloadTable_triggered();
 
+    void on_tblVwMain_clicked(const QModelIndex &index);
+
+    void on_actionDeleteUser_triggered();
+
 private:
     Ui::MainWindow *ui;
 
@@ -37,5 +41,7 @@ private:
     QSqlTableModel *model;
 
     addNewUser *dialogAddNewUser;
+
+    int row;
 };
 #endif // MAINWINDOW_H
