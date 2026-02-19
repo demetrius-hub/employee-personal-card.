@@ -21,6 +21,7 @@ MainWindow::MainWindow(QWidget *parent)
     // Передача данных в QTableView.
     model = new QSqlTableModel(this, db);
     model->setTable("users");
+    model->setSort(0, Qt::DescendingOrder);
     model->select();
 
     ui->tblVwMain->setModel(model);
@@ -49,6 +50,7 @@ void MainWindow::on_actionReloadTable_triggered()
 {
     model = new QSqlTableModel(this, db);
     model->setTable("users");
+    model->setSort(0, Qt::DescendingOrder);
     model->select();
 
     ui->tblVwMain->setModel(model);
@@ -69,6 +71,7 @@ void MainWindow::on_actionDeleteUser_triggered()
 
         model = new QSqlTableModel(this, db);
         model->setTable("users");
+        model->setSort(0, Qt::DescendingOrder);
         model->select();
 
         ui->tblVwMain->setModel(model);
