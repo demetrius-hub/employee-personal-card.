@@ -29,6 +29,7 @@ public:
     QVBoxLayout *verticalLayout;
     QLineEdit *lnEdtFullname;
     QLineEdit *lnEdtEmail;
+    QLineEdit *lnEdtAddress;
     QLineEdit *lnEdtPost;
     QCheckBox *chckBxHired;
     QHBoxLayout *horizontalLayout_2;
@@ -59,6 +60,11 @@ public:
         lnEdtEmail->setMaxLength(64);
 
         verticalLayout->addWidget(lnEdtEmail);
+
+        lnEdtAddress = new QLineEdit(addNewUser);
+        lnEdtAddress->setObjectName("lnEdtAddress");
+
+        verticalLayout->addWidget(lnEdtAddress);
 
         lnEdtPost = new QLineEdit(addNewUser);
         lnEdtPost->setObjectName("lnEdtPost");
@@ -123,6 +129,7 @@ public:
         addNewUser->setWindowTitle(QCoreApplication::translate("addNewUser", "\320\244\320\276\321\200\320\274\320\260 \320\264\320\276\320\261\320\260\320\262\320\273\320\265\320\275\320\270\321\217 \320\275\320\276\320\262\320\276\320\263\320\276 \320\277\320\276\320\273\321\214\320\267\320\276\320\262\320\260\321\202\320\265\320\273\321\217", nullptr));
         lnEdtFullname->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\244\320\230\320\236", nullptr));
         lnEdtEmail->setPlaceholderText(QCoreApplication::translate("addNewUser", "Email", nullptr));
+        lnEdtAddress->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\220\320\264\321\200\320\265\321\201", nullptr));
         lnEdtPost->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\273\320\266\320\275\320\276\321\201\321\202\321\214", nullptr));
         chckBxHired->setText(QCoreApplication::translate("addNewUser", "\320\237\321\200\320\270\320\275\321\217\321\202 \320\275\320\260 \321\200\320\260\320\261\320\276\321\202\321\203", nullptr));
         lblDateEmployment->setText(QCoreApplication::translate("addNewUser", "\320\224\320\260\321\202\320\260 \321\202\321\200\321\203\320\264\320\276\321\203\321\201\321\202\321\200\320\276\320\271\321\201\321\202\320\262\320\260:", nullptr));

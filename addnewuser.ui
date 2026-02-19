@@ -47,6 +47,13 @@
     </widget>
    </item>
    <item>
+    <widget class="QLineEdit" name="lnEdtAddress">
+     <property name="placeholderText">
+      <string>Адрес</string>
+     </property>
+    </widget>
+   </item>
+   <item>
     <widget class="QLineEdit" name="lnEdtPost">
      <property name="maxLength">
       <number>64</number>
