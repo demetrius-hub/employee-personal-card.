@@ -5,5 +5,6 @@
         <file>img/delete_user.ico</file>
         <file>img/edit_user_2.ico</file>
         <file>img/refresh.ico</file>
+        <file>img/lk.ico</file>
     </qresource>
 </RCC>

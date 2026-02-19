@@ -60,6 +60,7 @@ void MainWindow::on_actionReloadTable_triggered()
 void MainWindow::on_tblVwMain_clicked(const QModelIndex &index)
 {
     ui->actionDeleteUser->setEnabled(true);
+    ui->actionOpenLKS->setEnabled(true);
     row = index.row();
 }
 
@@ -79,9 +80,11 @@ void MainWindow::on_actionDeleteUser_triggered()
         row = 0;
 
         ui->actionDeleteUser->setEnabled(false);
+        ui->actionOpenLKS->setEnabled(false);
     }
     else {
         ui->actionDeleteUser->setEnabled(false);
+        ui->actionOpenLKS->setEnabled(false);
         QMessageBox::warning(this, "Внимание!", "Сначала выберите в таблице пользователя, которого собираетесь удалить.");
     }
 }

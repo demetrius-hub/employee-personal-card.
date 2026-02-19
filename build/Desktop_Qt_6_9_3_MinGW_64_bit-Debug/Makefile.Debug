@@ -114,6 +114,7 @@ debug/qrc_res.cpp: ../../res.qrc \
 		../../img/refresh.ico \
 		../../img/edit_user_2.ico \
 		../../img/delete_user.ico \
+		../../img/lk.ico \
 		../../img/add_user.ico
 	C:\Qt\6.9.3\mingw_64\bin\rcc.exe -name res --no-zstd ..\..\res.qrc -o debug\qrc_res.cpp
 
@@ -1306,7 +1307,10 @@ debug/mainwindow.o: ../../mainwindow.cpp ../../mainwindow.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlayout.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlayoutitem.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qgridlayout.h \
-		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QWidget
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QWidget \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QMessageBox \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qmessagebox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o debug\mainwindow.o ..\..\mainwindow.cpp
 
 debug/qrc_res.o: debug/qrc_res.cpp 

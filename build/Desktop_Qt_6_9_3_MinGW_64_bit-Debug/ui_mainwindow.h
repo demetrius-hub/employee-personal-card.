@@ -33,6 +33,7 @@ public:
     QAction *actionAddUser;
     QAction *actionExit;
     QAction *actionReloadTable;
+    QAction *actionOpenLKS;
     QWidget *centralwidget;
     QVBoxLayout *verticalLayout;
     QTableView *tblVwMain;
@@ -77,6 +78,12 @@ public:
         QIcon icon4;
         icon4.addFile(QString::fromUtf8(":/media/img/refresh.ico"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
         actionReloadTable->setIcon(icon4);
+        actionOpenLKS = new QAction(MainWindow);
+        actionOpenLKS->setObjectName("actionOpenLKS");
+        actionOpenLKS->setEnabled(false);
+        QIcon icon5;
+        icon5.addFile(QString::fromUtf8(":/media/img/lk.ico"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
+        actionOpenLKS->setIcon(icon5);
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName("centralwidget");
         verticalLayout = new QVBoxLayout(centralwidget);
@@ -117,12 +124,15 @@ public:
         menu->addAction(actionAddUser);
         menu->addAction(actionDeleteUser);
         menu->addAction(actionEditUser);
+        menu->addAction(actionOpenLKS);
         menu->addAction(actionReloadTable);
         menu->addSeparator();
         menu->addAction(actionExit);
         toolBar->addAction(actionAddUser);
         toolBar->addAction(actionDeleteUser);
         toolBar->addAction(actionEditUser);
+        toolBar->addAction(actionOpenLKS);
+        toolBar->addSeparator();
         toolBar->addAction(actionReloadTable);
 
         retranslateUi(MainWindow);
@@ -146,6 +156,10 @@ public:
         actionReloadTable->setText(QCoreApplication::translate("MainWindow", "\320\236\320\261\320\275\320\276\320\262\320\270\321\202\321\214 \321\202\320\260\320\261\320\273\320\270\321\206\321\203", nullptr));
 #if QT_CONFIG(shortcut)
         actionReloadTable->setShortcut(QCoreApplication::translate("MainWindow", "F5", nullptr));
+#endif // QT_CONFIG(shortcut)
+        actionOpenLKS->setText(QCoreApplication::translate("MainWindow", "\320\236\321\202\320\272\321\200\321\213\321\202\321\214 \320\233\320\232\320\241", nullptr));
+#if QT_CONFIG(shortcut)
+        actionOpenLKS->setShortcut(QCoreApplication::translate("MainWindow", "Ctrl+Alt+L", nullptr));
 #endif // QT_CONFIG(shortcut)
         menu->setTitle(QCoreApplication::translate("MainWindow", "\320\244\320\260\320\271\320\273", nullptr));
         menu_2->setTitle(QCoreApplication::translate("MainWindow", "\320\235\320\260\321\201\321\202\321\200\320\276\320\271\320\272\320\270", nullptr));
