@@ -63,7 +63,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
         if (ui->chckBxHired->isChecked()) {
             status = "1";
             QDate getDate = ui->dtEdtEployment->date();
-            dateString = getDate.toString("dd-MM-yyyy");
+            dateString = getDate.toString("dd.MM.yyyy");
         }
 
         queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `email`, `address`, `post`, `date_employment`, `status`) VALUES (NULL, '" + fullName + "', '" + emailEd + "', '" + adresEd + "', '" + postEd + "', '" + dateString + "', " + status + ")");
