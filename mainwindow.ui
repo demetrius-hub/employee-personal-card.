@@ -65,6 +65,7 @@
     <addaction name="actionAddUser"/>
     <addaction name="actionDeleteUser"/>
     <addaction name="actionEditUser"/>
+    <addaction name="separator"/>
     <addaction name="actionOpenLKS"/>
     <addaction name="actionReloadTable"/>
     <addaction name="separator"/>
@@ -101,8 +102,8 @@
    <addaction name="actionAddUser"/>
    <addaction name="actionDeleteUser"/>
    <addaction name="actionEditUser"/>
-   <addaction name="actionOpenLKS"/>
    <addaction name="separator"/>
+   <addaction name="actionOpenLKS"/>
    <addaction name="actionReloadTable"/>
   </widget>
   <action name="actionEditUser">

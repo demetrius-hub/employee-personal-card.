@@ -124,6 +124,7 @@ public:
         menu->addAction(actionAddUser);
         menu->addAction(actionDeleteUser);
         menu->addAction(actionEditUser);
+        menu->addSeparator();
         menu->addAction(actionOpenLKS);
         menu->addAction(actionReloadTable);
         menu->addSeparator();
@@ -131,8 +132,8 @@ public:
         toolBar->addAction(actionAddUser);
         toolBar->addAction(actionDeleteUser);
         toolBar->addAction(actionEditUser);
-        toolBar->addAction(actionOpenLKS);
         toolBar->addSeparator();
+        toolBar->addAction(actionOpenLKS);
         toolBar->addAction(actionReloadTable);
 
         retranslateUi(MainWindow);
