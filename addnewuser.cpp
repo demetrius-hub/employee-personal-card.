@@ -10,6 +10,10 @@ addNewUser::addNewUser(QWidget *parent)
     ui->setupUi(this);
 
     queryAdd = new QSqlQuery("db"); // Инициализация запроса.
+
+    // Установка QDateEdit на актуальную дату.
+    QDate date = QDate::currentDate();
+    ui->dtEdtEployment->setDate(date);
 }
 
 addNewUser::~addNewUser()
