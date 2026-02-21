@@ -7,6 +7,7 @@
 #include <QDebug>
 #include <QSqlTableModel>
 #include <addnewuser.h>
+#include <personalcard.h>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -33,6 +34,8 @@ private slots:
 
     void on_actionDeleteUser_triggered();
 
+    void on_actionOpenLKS_triggered();
+
 private:
     Ui::MainWindow *ui;
 
@@ -41,6 +44,7 @@ private:
     QSqlTableModel *model;
 
     addNewUser *dialogAddNewUser;
+    personalcard *dialogPesonalCard;
 
     int row;
 };

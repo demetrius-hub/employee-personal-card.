@@ -45,6 +45,13 @@ void MainWindow::on_actionAddUser_triggered()
     dialogAddNewUser->exec();
 }
 
+// Показать диалоговое окно "Личная карточка сотрудника".
+void MainWindow::on_actionOpenLKS_triggered()
+{
+    dialogPesonalCard = new personalcard(this);
+    dialogPesonalCard->exec();
+}
+
 // Обновить таблицу.
 void MainWindow::on_actionReloadTable_triggered()
 {

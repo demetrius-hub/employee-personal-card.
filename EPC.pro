@@ -11,15 +11,18 @@ CONFIG += c++17
 SOURCES += \
     addnewuser.cpp \
     main.cpp \
-    mainwindow.cpp
+    mainwindow.cpp \
+    personalcard.cpp
 
 HEADERS += \
     addnewuser.h \
-    mainwindow.h
+    mainwindow.h \
+    personalcard.h
 
 FORMS += \
     addnewuser.ui \
-    mainwindow.ui
+    mainwindow.ui \
+    personalcard.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
