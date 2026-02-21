@@ -22,6 +22,7 @@ void addNewUser::on_pshBttnClrFrmAddNewUser_clicked()
 {
     ui->lnEdtFullname->setText("");
     ui->lnEdtEmail->setText("");
+    ui->lnEdtAddress->setText("");
     ui->lnEdtPost->setText("");
     ui->chckBxHired->setChecked(false);
 }
