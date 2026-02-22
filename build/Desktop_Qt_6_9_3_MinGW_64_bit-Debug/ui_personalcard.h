@@ -14,7 +14,9 @@
 #include <QtWidgets/QDialog>
 #include <QtWidgets/QFormLayout>
 #include <QtWidgets/QFrame>
+#include <QtWidgets/QHBoxLayout>
 #include <QtWidgets/QLabel>
+#include <QtWidgets/QPushButton>
 #include <QtWidgets/QSpacerItem>
 #include <QtWidgets/QTextEdit>
 #include <QtWidgets/QVBoxLayout>
@@ -30,12 +32,18 @@ public:
     QFormLayout *formLayout_2;
     QLabel *lblLksItem1;
     QLabel *lblLksFullname;
-    QLabel *lblLksPost;
     QLabel *lblLksItem2;
+    QLabel *lblLksPost;
+    QLabel *lblLksItem3;
+    QLabel *lblLksEployment;
     QSpacerItem *horizontalSpacer;
     QFrame *line;
     QLabel *label;
     QTextEdit *textEdit;
+    QFrame *line_2;
+    QHBoxLayout *horizontalLayout_4;
+    QPushButton *pushButton_2;
+    QPushButton *pushButton;
 
     void setupUi(QDialog *personalcard)
     {
@@ -52,12 +60,15 @@ public:
         lblLksAva->setObjectName("lblLksAva");
         lblLksAva->setMinimumSize(QSize(256, 256));
         lblLksAva->setMaximumSize(QSize(256, 256));
-        lblLksAva->setStyleSheet(QString::fromUtf8("background-color: gray;"));
+        lblLksAva->setStyleSheet(QString::fromUtf8("background-color: #DDDDDD;"));
+        lblLksAva->setPixmap(QPixmap(QString::fromUtf8(":/media/img/form.ico")));
+        lblLksAva->setAlignment(Qt::AlignmentFlag::AlignCenter);
 
         formLayout->setWidget(0, QFormLayout::ItemRole::LabelRole, lblLksAva);
 
         formLayout_2 = new QFormLayout();
         formLayout_2->setObjectName("formLayout_2");
+        formLayout_2->setContentsMargins(14, -1, -1, -1);
         lblLksItem1 = new QLabel(personalcard);
         lblLksItem1->setObjectName("lblLksItem1");
         QFont font;
@@ -71,16 +82,28 @@ public:
 
         formLayout_2->setWidget(0, QFormLayout::ItemRole::FieldRole, lblLksFullname);
 
-        lblLksPost = new QLabel(personalcard);
-        lblLksPost->setObjectName("lblLksPost");
-
-        formLayout_2->setWidget(1, QFormLayout::ItemRole::FieldRole, lblLksPost);
-
         lblLksItem2 = new QLabel(personalcard);
         lblLksItem2->setObjectName("lblLksItem2");
         lblLksItem2->setFont(font);
 
         formLayout_2->setWidget(1, QFormLayout::ItemRole::LabelRole, lblLksItem2);
+
+        lblLksPost = new QLabel(personalcard);
+        lblLksPost->setObjectName("lblLksPost");
+
+        formLayout_2->setWidget(1, QFormLayout::ItemRole::FieldRole, lblLksPost);
+
+        lblLksItem3 = new QLabel(personalcard);
+        lblLksItem3->setObjectName("lblLksItem3");
+        lblLksItem3->setFont(font);
+        lblLksItem3->setStyleSheet(QString::fromUtf8("color: black;"));
+
+        formLayout_2->setWidget(2, QFormLayout::ItemRole::LabelRole, lblLksItem3);
+
+        lblLksEployment = new QLabel(personalcard);
+        lblLksEployment->setObjectName("lblLksEployment");
+
+        formLayout_2->setWidget(2, QFormLayout::ItemRole::FieldRole, lblLksEployment);
 
 
         formLayout->setLayout(0, QFormLayout::ItemRole::FieldRole, formLayout_2);
@@ -106,9 +129,34 @@ public:
 
         textEdit = new QTextEdit(personalcard);
         textEdit->setObjectName("textEdit");
+        textEdit->setMaximumSize(QSize(16777215, 16777215));
         textEdit->setReadOnly(true);
 
         verticalLayout->addWidget(textEdit);
+
+        line_2 = new QFrame(personalcard);
+        line_2->setObjectName("line_2");
+        line_2->setFrameShape(QFrame::Shape::HLine);
+        line_2->setFrameShadow(QFrame::Shadow::Sunken);
+
+        verticalLayout->addWidget(line_2);
+
+        horizontalLayout_4 = new QHBoxLayout();
+        horizontalLayout_4->setObjectName("horizontalLayout_4");
+        pushButton_2 = new QPushButton(personalcard);
+        pushButton_2->setObjectName("pushButton_2");
+        pushButton_2->setFocusPolicy(Qt::FocusPolicy::StrongFocus);
+
+        horizontalLayout_4->addWidget(pushButton_2);
+
+        pushButton = new QPushButton(personalcard);
+        pushButton->setObjectName("pushButton");
+        pushButton->setFocusPolicy(Qt::FocusPolicy::StrongFocus);
+
+        horizontalLayout_4->addWidget(pushButton);
+
+
+        verticalLayout->addLayout(horizontalLayout_4);
 
 
         retranslateUi(personalcard);
@@ -119,12 +167,16 @@ public:
     void retranslateUi(QDialog *personalcard)
     {
         personalcard->setWindowTitle(QCoreApplication::translate("personalcard", "\320\233\320\270\321\207\320\275\320\260\321\217 \320\272\320\260\321\200\321\202\320\276\321\207\320\272\320\260 \321\201\320\276\321\202\321\200\321\203\320\264\320\275\320\270\320\272\320\260", nullptr));
-        lblLksAva->setText(QCoreApplication::translate("personalcard", "\320\220\320\262\320\260\321\202\320\260\321\200 \320\277\320\276\320\273\321\214\320\267\320\276\320\262\320\260\321\202\320\265\320\273\321\217", nullptr));
+        lblLksAva->setText(QString());
         lblLksItem1->setText(QCoreApplication::translate("personalcard", "\320\244\320\230\320\236:", nullptr));
         lblLksFullname->setText(QCoreApplication::translate("personalcard", "\320\232\320\260\321\206\321\216\320\277\320\265\320\275\320\272\320\276 \320\230\320\263\320\275\320\260\321\202 \320\230\320\263\320\275\320\260\321\202\320\276\320\262\320\270\321\207", nullptr));
-        lblLksPost->setText(QCoreApplication::translate("personalcard", "\320\236\321\205\321\200\320\260\320\275\320\275\320\270\320\272", nullptr));
         lblLksItem2->setText(QCoreApplication::translate("personalcard", "\320\224\320\276\320\273\320\266\320\275\320\276\321\201\321\202\321\214:", nullptr));
+        lblLksPost->setText(QCoreApplication::translate("personalcard", "\320\236\321\205\321\200\320\260\320\275\320\275\320\270\320\272", nullptr));
+        lblLksItem3->setText(QCoreApplication::translate("personalcard", "\320\241\321\202\320\260\320\266:", nullptr));
+        lblLksEployment->setText(QCoreApplication::translate("personalcard", "1 \320\223\320\276\320\264", nullptr));
         label->setText(QCoreApplication::translate("personalcard", "\320\245\320\260\321\200\320\260\320\272\321\202\320\265\321\200\320\270\321\201\321\202\320\270\320\272\320\260:", nullptr));
+        pushButton_2->setText(QCoreApplication::translate("personalcard", "\320\255\320\272\321\201\320\277\320\276\321\200\321\202\320\270\321\200\320\276\320\262\320\260\321\202\321\214", nullptr));
+        pushButton->setText(QCoreApplication::translate("personalcard", "\320\227\320\260\320\272\321\200\321\213\321\202\321\214", nullptr));
     } // retranslateUi
 
 };
