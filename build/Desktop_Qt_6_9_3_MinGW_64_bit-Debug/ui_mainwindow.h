@@ -94,6 +94,7 @@ public:
         tblVwMain->setContextMenuPolicy(Qt::ContextMenuPolicy::CustomContextMenu);
         tblVwMain->setEditTriggers(QAbstractItemView::EditTrigger::NoEditTriggers);
         tblVwMain->setWordWrap(true);
+        tblVwMain->horizontalHeader()->setCascadingSectionResizes(false);
         tblVwMain->horizontalHeader()->setStretchLastSection(false);
         tblVwMain->verticalHeader()->setStretchLastSection(false);
 

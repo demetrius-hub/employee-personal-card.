@@ -36,6 +36,20 @@ public:
     QLabel *lblLksPost;
     QLabel *lblLksItem3;
     QLabel *lblLksEployment;
+    QLabel *lblLksItem4;
+    QLabel *lblLksEducation;
+    QLabel *lblLksItem5;
+    QLabel *lblLksAge;
+    QSpacerItem *horizontalSpacer_2;
+    QLabel *lblLksItem6;
+    QLabel *lblLksTel;
+    QLabel *lblLksItem7;
+    QLabel *lblLksAddress;
+    QLabel *lblLksItem8;
+    QLabel *lblLksEmail;
+    QLabel *lblLksItem9;
+    QLabel *lblLksSoc;
+    QFormLayout *formLayout_4;
     QSpacerItem *horizontalSpacer;
     QFrame *line;
     QLabel *label;
@@ -74,22 +88,26 @@ public:
         QFont font;
         font.setBold(true);
         lblLksItem1->setFont(font);
+        lblLksItem1->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
 
         formLayout_2->setWidget(0, QFormLayout::ItemRole::LabelRole, lblLksItem1);
 
         lblLksFullname = new QLabel(personalcard);
         lblLksFullname->setObjectName("lblLksFullname");
+        lblLksFullname->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
 
         formLayout_2->setWidget(0, QFormLayout::ItemRole::FieldRole, lblLksFullname);
 
         lblLksItem2 = new QLabel(personalcard);
         lblLksItem2->setObjectName("lblLksItem2");
         lblLksItem2->setFont(font);
+        lblLksItem2->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
 
         formLayout_2->setWidget(1, QFormLayout::ItemRole::LabelRole, lblLksItem2);
 
         lblLksPost = new QLabel(personalcard);
         lblLksPost->setObjectName("lblLksPost");
+        lblLksPost->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
 
         formLayout_2->setWidget(1, QFormLayout::ItemRole::FieldRole, lblLksPost);
 
@@ -97,13 +115,102 @@ public:
         lblLksItem3->setObjectName("lblLksItem3");
         lblLksItem3->setFont(font);
         lblLksItem3->setStyleSheet(QString::fromUtf8("color: black;"));
+        lblLksItem3->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
 
         formLayout_2->setWidget(2, QFormLayout::ItemRole::LabelRole, lblLksItem3);
 
         lblLksEployment = new QLabel(personalcard);
         lblLksEployment->setObjectName("lblLksEployment");
+        lblLksEployment->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
 
         formLayout_2->setWidget(2, QFormLayout::ItemRole::FieldRole, lblLksEployment);
+
+        lblLksItem4 = new QLabel(personalcard);
+        lblLksItem4->setObjectName("lblLksItem4");
+        lblLksItem4->setFont(font);
+        lblLksItem4->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(3, QFormLayout::ItemRole::LabelRole, lblLksItem4);
+
+        lblLksEducation = new QLabel(personalcard);
+        lblLksEducation->setObjectName("lblLksEducation");
+        lblLksEducation->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(3, QFormLayout::ItemRole::FieldRole, lblLksEducation);
+
+        lblLksItem5 = new QLabel(personalcard);
+        lblLksItem5->setObjectName("lblLksItem5");
+        lblLksItem5->setFont(font);
+        lblLksItem5->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(4, QFormLayout::ItemRole::LabelRole, lblLksItem5);
+
+        lblLksAge = new QLabel(personalcard);
+        lblLksAge->setObjectName("lblLksAge");
+        lblLksAge->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(4, QFormLayout::ItemRole::FieldRole, lblLksAge);
+
+        horizontalSpacer_2 = new QSpacerItem(40, 5, QSizePolicy::Policy::Expanding, QSizePolicy::Policy::Minimum);
+
+        formLayout_2->setItem(5, QFormLayout::ItemRole::SpanningRole, horizontalSpacer_2);
+
+        lblLksItem6 = new QLabel(personalcard);
+        lblLksItem6->setObjectName("lblLksItem6");
+        lblLksItem6->setFont(font);
+        lblLksItem6->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(6, QFormLayout::ItemRole::LabelRole, lblLksItem6);
+
+        lblLksTel = new QLabel(personalcard);
+        lblLksTel->setObjectName("lblLksTel");
+        lblLksTel->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(6, QFormLayout::ItemRole::FieldRole, lblLksTel);
+
+        lblLksItem7 = new QLabel(personalcard);
+        lblLksItem7->setObjectName("lblLksItem7");
+        lblLksItem7->setFont(font);
+        lblLksItem7->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(7, QFormLayout::ItemRole::LabelRole, lblLksItem7);
+
+        lblLksAddress = new QLabel(personalcard);
+        lblLksAddress->setObjectName("lblLksAddress");
+        lblLksAddress->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(7, QFormLayout::ItemRole::FieldRole, lblLksAddress);
+
+        lblLksItem8 = new QLabel(personalcard);
+        lblLksItem8->setObjectName("lblLksItem8");
+        lblLksItem8->setFont(font);
+        lblLksItem8->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(8, QFormLayout::ItemRole::LabelRole, lblLksItem8);
+
+        lblLksEmail = new QLabel(personalcard);
+        lblLksEmail->setObjectName("lblLksEmail");
+        lblLksEmail->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(8, QFormLayout::ItemRole::FieldRole, lblLksEmail);
+
+        lblLksItem9 = new QLabel(personalcard);
+        lblLksItem9->setObjectName("lblLksItem9");
+        lblLksItem9->setFont(font);
+        lblLksItem9->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(9, QFormLayout::ItemRole::LabelRole, lblLksItem9);
+
+        lblLksSoc = new QLabel(personalcard);
+        lblLksSoc->setObjectName("lblLksSoc");
+        lblLksSoc->setTextInteractionFlags(Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse);
+
+        formLayout_2->setWidget(9, QFormLayout::ItemRole::FieldRole, lblLksSoc);
+
+        formLayout_4 = new QFormLayout();
+        formLayout_4->setObjectName("formLayout_4");
+
+        formLayout_2->setLayout(10, QFormLayout::ItemRole::LabelRole, formLayout_4);
 
 
         formLayout->setLayout(0, QFormLayout::ItemRole::FieldRole, formLayout_2);
@@ -174,6 +281,18 @@ public:
         lblLksPost->setText(QCoreApplication::translate("personalcard", "\320\236\321\205\321\200\320\260\320\275\320\275\320\270\320\272", nullptr));
         lblLksItem3->setText(QCoreApplication::translate("personalcard", "\320\241\321\202\320\260\320\266:", nullptr));
         lblLksEployment->setText(QCoreApplication::translate("personalcard", "1 \320\223\320\276\320\264", nullptr));
+        lblLksItem4->setText(QCoreApplication::translate("personalcard", "\320\236\320\261\321\200\320\260\320\267\320\276\320\262\320\260\320\275\320\270\320\265:", nullptr));
+        lblLksEducation->setText(QCoreApplication::translate("personalcard", "\320\241\321\200\320\265\320\264\320\275\320\265\320\265=\321\202\320\265\321\205\320\275\320\270\321\207\320\265\321\201\320\272\320\276\320\265", nullptr));
+        lblLksItem5->setText(QCoreApplication::translate("personalcard", "\320\222\320\276\320\267\321\200\320\260\321\201\321\202:", nullptr));
+        lblLksAge->setText(QCoreApplication::translate("personalcard", "53", nullptr));
+        lblLksItem6->setText(QCoreApplication::translate("personalcard", "\320\242\320\265\320\273\320\265\321\204\320\276\320\275:", nullptr));
+        lblLksTel->setText(QCoreApplication::translate("personalcard", "+74953142268", nullptr));
+        lblLksItem7->setText(QCoreApplication::translate("personalcard", "\320\220\320\264\321\200\320\265\321\201:", nullptr));
+        lblLksAddress->setText(QCoreApplication::translate("personalcard", "\320\263. \320\234\320\276\321\201\320\272\320\262\320\260, \321\203\320\273. \320\233\320\265\320\275\320\270\320\275\320\260, \320\264. 84, \320\272\320\262. 26", nullptr));
+        lblLksItem8->setText(QCoreApplication::translate("personalcard", "Emal:", nullptr));
+        lblLksEmail->setText(QCoreApplication::translate("personalcard", "ignat_ignatovich@yandex.ru", nullptr));
+        lblLksItem9->setText(QCoreApplication::translate("personalcard", "\320\241\320\276\321\206\321\201\320\265\321\202\320\270:", nullptr));
+        lblLksSoc->setText(QCoreApplication::translate("personalcard", "@ignat", nullptr));
         label->setText(QCoreApplication::translate("personalcard", "\320\245\320\260\321\200\320\260\320\272\321\202\320\265\321\200\320\270\321\201\321\202\320\270\320\272\320\260:", nullptr));
         pushButton_2->setText(QCoreApplication::translate("personalcard", "\320\255\320\272\321\201\320\277\320\276\321\200\321\202\320\270\321\200\320\276\320\262\320\260\321\202\321\214", nullptr));
         pushButton->setText(QCoreApplication::translate("personalcard", "\320\227\320\260\320\272\321\200\321\213\321\202\321\214", nullptr));

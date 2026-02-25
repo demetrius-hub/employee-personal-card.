@@ -25,6 +25,10 @@ MainWindow::MainWindow(QWidget *parent)
     model->select();
 
     ui->tblVwMain->setModel(model);
+
+    ui->tblVwMain->horizontalHeader()->setSectionResizeMode(1, QHeaderView::Stretch);
+    ui->tblVwMain->horizontalHeader()->setSectionResizeMode(3, QHeaderView::Stretch);
+    ui->tblVwMain->horizontalHeader()->setSectionResizeMode(4, QHeaderView::Stretch);
 }
 
 MainWindow::~MainWindow()
