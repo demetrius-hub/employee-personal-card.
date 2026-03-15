@@ -59,6 +59,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
     else {
         QString
             fullName = ui->lnEdtFullname->text(),
+            ageUser = ui->spnBxAge->text(),
             emailEd = ui->lnEdtEmail->text(),
             adresEd = ui->lnEdtAddress->text(),
             postEd = ui->lnEdtPost->text(),
@@ -71,7 +72,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
             dateString = getDate.toString("dd.MM.yyyy");
         }
 
-        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `email`, `address`, `post`, `date_employment`, `status`) VALUES (NULL, '" + fullName + "', '" + emailEd + "', '" + adresEd + "', '" + postEd + "', '" + dateString + "', " + status + ")");
+        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `age`, `email`, `address`, `post`, `date_employment`, `status`) VALUES (NULL, '" + fullName + "', '" + ageUser + "', '" + emailEd + "', '" + adresEd + "', '" + postEd + "', '" + dateString + "', " + status + ")");
 
         addNewUser::close();
     }
