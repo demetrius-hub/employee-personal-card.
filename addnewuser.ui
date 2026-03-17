@@ -52,6 +52,19 @@
     </widget>
    </item>
    <item>
+    <widget class="QLineEdit" name="lnEdtPhone">
+     <property name="maxLength">
+      <number>16</number>
+     </property>
+     <property name="placeholderText">
+      <string>Номер телефона</string>
+     </property>
+     <property name="clearButtonEnabled">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
     <widget class="QCheckBox" name="chckBxHired">
      <property name="maximumSize">
       <size>

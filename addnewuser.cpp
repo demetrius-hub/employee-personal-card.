@@ -28,6 +28,7 @@ void addNewUser::on_pshBttnClrFrmAddNewUser_clicked()
     ui->lnEdtEmail->setText("");
     ui->lnEdtAddress->setText("");
     ui->lnEdtPost->setText("");
+    ui->lnEdtPhone->setText("");
     ui->chckBxHired->setChecked(false);
 }
 
@@ -56,6 +57,8 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
         QMessageBox::warning(this, "Внимание!", "Поле 'Адрес' не должно быть пустым!");
     else if (ui->lnEdtPost->text() == "")
         QMessageBox::warning(this, "Внимание!", "Поле 'Должность' не должно быть пустым!");
+    else if (ui->lnEdtPhone->text() == "")
+        QMessageBox::warning(this, "Внимание!", "Поле 'Номер телефона' не должно быть пустым!");
     else {
         QString
             fullName = ui->lnEdtFullname->text(),
@@ -63,6 +66,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
             emailEd = ui->lnEdtEmail->text(),
             adresEd = ui->lnEdtAddress->text(),
             postEd = ui->lnEdtPost->text(),
+            phoneNum = ui->lnEdtPhone->text(),
             dateString = "",
             status = "0";
 
@@ -72,7 +76,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
             dateString = getDate.toString("dd.MM.yyyy");
         }
 
-        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `age`, `email`, `address`, `post`, `date_employment`, `status`) VALUES (NULL, '" + fullName + "', '" + ageUser + "', '" + emailEd + "', '" + adresEd + "', '" + postEd + "', '" + dateString + "', " + status + ")");
+        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `age`, `email`, `address`, `phone_number`, `post`, `date_employment`, `status`) VALUES (NULL, '" + fullName + "', '" + ageUser + "', '" + emailEd + "', '" + adresEd + "', '" + phoneNum + "', '" + postEd + "', '" + dateString + "', " + status + ")");
 
         addNewUser::close();
     }
