@@ -14,6 +14,10 @@ addNewUser::addNewUser(QWidget *parent)
     // Установка QDateEdit на актуальную дату.
     QDate date = QDate::currentDate();
     ui->dtEdtEployment->setDate(date);
+
+    // Заполнение ComboBox "Образование".
+    QStringList educationList = {"Среднее общее", "Среднее профессиональное ", "Высшее образование"};
+    ui->cmbBxEducation->addItems(educationList);
 }
 
 addNewUser::~addNewUser()
@@ -31,6 +35,7 @@ void addNewUser::on_pshBttnClrFrmAddNewUser_clicked()
     ui->lnEdtPhone->setText("");
     ui->chckBxHired->setChecked(false);
     ui->txtEdtCharacteristic->setText("");
+    ui->cmbBxEducation->clear();
 }
 
 // Установка галочки "Принят на работу" и соответствующая активация виджета даты трудоустройства.
@@ -56,6 +61,8 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
         QMessageBox::warning(this, "Внимание!", "Поле 'Email' не должно быть пустым!");
     else if (ui->lnEdtAddress->text() == "")
         QMessageBox::warning(this, "Внимание!", "Поле 'Адрес' не должно быть пустым!");
+    else if (ui->cmbBxEducation->currentText() == "")
+        QMessageBox::warning(this, "Внимание!", "Выберите образование сотрудника!");
     else if (ui->lnEdtPost->text() == "")
         QMessageBox::warning(this, "Внимание!", "Поле 'Должность' не должно быть пустым!");
     else if (ui->lnEdtPhone->text() == "")
@@ -69,6 +76,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
             postEd = ui->lnEdtPost->text(),
             phoneNum = ui->lnEdtPhone->text(),
             characteristicTxt = ui->txtEdtCharacteristic->toPlainText(),
+            getEducation = ui->cmbBxEducation->currentText(),
             dateString = "",
             status = "0";
 
@@ -78,7 +86,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
             dateString = getDate.toString("dd.MM.yyyy");
         }
 
-        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `age`, `email`, `address`, `phone_number`, `post`, `date_employment`, `characteristic`, `status`) VALUES (NULL, '" + fullName + "', '" + ageUser + "', '" + emailEd + "', '" + adresEd + "', '" + phoneNum + "', '" + postEd + "', '" + dateString + "', '" + characteristicTxt + "', " + status + ")");
+        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `age`, `email`, `address`, `phone_number`, `post`, `date_employment`, `education`, `characteristic`, `status`) VALUES (NULL, '" + fullName + "', '" + ageUser + "', '" + emailEd + "', '" + adresEd + "', '" + phoneNum + "', '" + postEd + "', '" + dateString + "', '" + getEducation + "', '" + characteristicTxt + "', " + status + ")");
 
         addNewUser::close();
     }

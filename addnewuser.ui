@@ -25,6 +25,19 @@
     </widget>
    </item>
    <item>
+    <widget class="QLineEdit" name="lnEdtPhone">
+     <property name="maxLength">
+      <number>16</number>
+     </property>
+     <property name="placeholderText">
+      <string>Номер телефона</string>
+     </property>
+     <property name="clearButtonEnabled">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
     <widget class="QLineEdit" name="lnEdtEmail">
      <property name="maxLength">
       <number>64</number>
@@ -42,25 +55,32 @@
     </widget>
    </item>
    <item>
+    <spacer name="horizontalSpacer">
+     <property name="orientation">
+      <enum>Qt::Orientation::Horizontal</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>40</width>
+       <height>20</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <widget class="QComboBox" name="cmbBxEducation">
+     <property name="placeholderText">
+      <string>Образование</string>
+     </property>
+    </widget>
+   </item>
+   <item>
     <widget class="QLineEdit" name="lnEdtPost">
      <property name="maxLength">
       <number>64</number>
      </property>
      <property name="placeholderText">
       <string>Должность</string>
-     </property>
-    </widget>
-   </item>
-   <item>
-    <widget class="QLineEdit" name="lnEdtPhone">
-     <property name="maxLength">
-      <number>16</number>
-     </property>
-     <property name="placeholderText">
-      <string>Номер телефона</string>
-     </property>
-     <property name="clearButtonEnabled">
-      <bool>false</bool>
      </property>
     </widget>
    </item>
@@ -99,6 +119,13 @@
     </layout>
    </item>
    <item>
+    <widget class="QTextEdit" name="txtEdtCharacteristic">
+     <property name="placeholderText">
+      <string>Характеристика</string>
+     </property>
+    </widget>
+   </item>
+   <item>
     <layout class="QHBoxLayout" name="horizontalLayout_3">
      <item>
       <widget class="QLabel" name="label">
@@ -127,13 +154,6 @@
       </widget>
      </item>
     </layout>
-   </item>
-   <item>
-    <widget class="QTextEdit" name="txtEdtCharacteristic">
-     <property name="placeholderText">
-      <string>Характеристика</string>
-     </property>
-    </widget>
    </item>
    <item>
     <widget class="Line" name="line">
