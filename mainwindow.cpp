@@ -87,7 +87,7 @@ void MainWindow::on_actionDeleteUser_triggered()
 
         ui->tblVwMain->setModel(model);
 
-        row = 0;
+        row = -1;
 
         ui->actionDeleteUser->setEnabled(false);
         ui->actionOpenLKS->setEnabled(false);

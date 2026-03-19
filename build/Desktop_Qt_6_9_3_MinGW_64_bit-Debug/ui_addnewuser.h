@@ -16,6 +16,7 @@
 #include <QtWidgets/QDateEdit>
 #include <QtWidgets/QDialog>
 #include <QtWidgets/QFrame>
+#include <QtWidgets/QGroupBox>
 #include <QtWidgets/QHBoxLayout>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QLineEdit>
@@ -31,10 +32,15 @@ class Ui_addNewUser
 {
 public:
     QVBoxLayout *verticalLayout;
+    QHBoxLayout *horizontalLayout_6;
+    QLabel *lblAddFoto;
+    QGroupBox *groupBox;
+    QVBoxLayout *verticalLayout_3;
     QLineEdit *lnEdtFullname;
     QLineEdit *lnEdtPhone;
     QLineEdit *lnEdtEmail;
     QLineEdit *lnEdtAddress;
+    QPushButton *pushButton;
     QSpacerItem *horizontalSpacer;
     QComboBox *cmbBxEducation;
     QLineEdit *lnEdtPost;
@@ -55,32 +61,78 @@ public:
     {
         if (addNewUser->objectName().isEmpty())
             addNewUser->setObjectName("addNewUser");
-        addNewUser->resize(449, 440);
+        addNewUser->resize(449, 574);
         verticalLayout = new QVBoxLayout(addNewUser);
         verticalLayout->setObjectName("verticalLayout");
-        lnEdtFullname = new QLineEdit(addNewUser);
+        horizontalLayout_6 = new QHBoxLayout();
+        horizontalLayout_6->setObjectName("horizontalLayout_6");
+        horizontalLayout_6->setSizeConstraint(QLayout::SizeConstraint::SetMinimumSize);
+        horizontalLayout_6->setContentsMargins(-1, 0, -1, -1);
+        lblAddFoto = new QLabel(addNewUser);
+        lblAddFoto->setObjectName("lblAddFoto");
+        lblAddFoto->setMinimumSize(QSize(200, 0));
+        lblAddFoto->setStyleSheet(QString::fromUtf8("QLabel {\n"
+"	border: 1px dashed #333333;\n"
+"	color: balck;\n"
+"}"));
+        lblAddFoto->setAlignment(Qt::AlignmentFlag::AlignCenter);
+
+        horizontalLayout_6->addWidget(lblAddFoto);
+
+        groupBox = new QGroupBox(addNewUser);
+        groupBox->setObjectName("groupBox");
+        QSizePolicy sizePolicy(QSizePolicy::Policy::Preferred, QSizePolicy::Policy::Preferred);
+        sizePolicy.setHorizontalStretch(0);
+        sizePolicy.setVerticalStretch(0);
+        sizePolicy.setHeightForWidth(groupBox->sizePolicy().hasHeightForWidth());
+        groupBox->setSizePolicy(sizePolicy);
+        groupBox->setMinimumSize(QSize(0, 200));
+        groupBox->setAutoFillBackground(false);
+        groupBox->setStyleSheet(QString::fromUtf8("QGroupBox {\n"
+"	border: 0px;\n"
+"}"));
+        groupBox->setAlignment(Qt::AlignmentFlag::AlignHCenter|Qt::AlignmentFlag::AlignTop);
+        groupBox->setFlat(false);
+        verticalLayout_3 = new QVBoxLayout(groupBox);
+        verticalLayout_3->setObjectName("verticalLayout_3");
+        lnEdtFullname = new QLineEdit(groupBox);
         lnEdtFullname->setObjectName("lnEdtFullname");
         lnEdtFullname->setMaxLength(64);
 
-        verticalLayout->addWidget(lnEdtFullname);
+        verticalLayout_3->addWidget(lnEdtFullname);
 
-        lnEdtPhone = new QLineEdit(addNewUser);
+        lnEdtPhone = new QLineEdit(groupBox);
         lnEdtPhone->setObjectName("lnEdtPhone");
+        lnEdtPhone->setFocusPolicy(Qt::FocusPolicy::NoFocus);
         lnEdtPhone->setMaxLength(16);
         lnEdtPhone->setClearButtonEnabled(false);
 
-        verticalLayout->addWidget(lnEdtPhone);
+        verticalLayout_3->addWidget(lnEdtPhone);
 
-        lnEdtEmail = new QLineEdit(addNewUser);
+        lnEdtEmail = new QLineEdit(groupBox);
         lnEdtEmail->setObjectName("lnEdtEmail");
+        lnEdtEmail->setFocusPolicy(Qt::FocusPolicy::NoFocus);
         lnEdtEmail->setMaxLength(64);
 
-        verticalLayout->addWidget(lnEdtEmail);
+        verticalLayout_3->addWidget(lnEdtEmail);
 
-        lnEdtAddress = new QLineEdit(addNewUser);
+        lnEdtAddress = new QLineEdit(groupBox);
         lnEdtAddress->setObjectName("lnEdtAddress");
+        lnEdtAddress->setFocusPolicy(Qt::FocusPolicy::NoFocus);
+        lnEdtAddress->setMaxLength(64);
 
-        verticalLayout->addWidget(lnEdtAddress);
+        verticalLayout_3->addWidget(lnEdtAddress);
+
+        pushButton = new QPushButton(groupBox);
+        pushButton->setObjectName("pushButton");
+
+        verticalLayout_3->addWidget(pushButton);
+
+
+        horizontalLayout_6->addWidget(groupBox);
+
+
+        verticalLayout->addLayout(horizontalLayout_6);
 
         horizontalSpacer = new QSpacerItem(40, 20, QSizePolicy::Policy::Expanding, QSizePolicy::Policy::Minimum);
 
@@ -177,10 +229,13 @@ public:
     void retranslateUi(QDialog *addNewUser)
     {
         addNewUser->setWindowTitle(QCoreApplication::translate("addNewUser", "\320\244\320\276\321\200\320\274\320\260 \320\264\320\276\320\261\320\260\320\262\320\273\320\265\320\275\320\270\321\217 \320\275\320\276\320\262\320\276\320\263\320\276 \321\201\320\276\321\202\321\200\321\203\320\264\320\275\320\270\320\272\320\260", nullptr));
+        lblAddFoto->setText(QString());
+        groupBox->setTitle(QString());
         lnEdtFullname->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\244\320\230\320\236", nullptr));
         lnEdtPhone->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\235\320\276\320\274\320\265\321\200 \321\202\320\265\320\273\320\265\321\204\320\276\320\275\320\260", nullptr));
         lnEdtEmail->setPlaceholderText(QCoreApplication::translate("addNewUser", "Email", nullptr));
         lnEdtAddress->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\220\320\264\321\200\320\265\321\201", nullptr));
+        pushButton->setText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\261\320\260\320\262\320\270\321\202\321\214 \321\204\320\276\321\202\320\276", nullptr));
         cmbBxEducation->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\236\320\261\321\200\320\260\320\267\320\276\320\262\320\260\320\275\320\270\320\265", nullptr));
         lnEdtPost->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\273\320\266\320\275\320\276\321\201\321\202\321\214", nullptr));
         chckBxHired->setText(QCoreApplication::translate("addNewUser", "\320\237\321\200\320\270\320\275\321\217\321\202 \320\275\320\260 \321\200\320\260\320\261\320\276\321\202\321\203", nullptr));
