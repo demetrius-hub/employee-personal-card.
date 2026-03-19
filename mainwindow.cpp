@@ -77,7 +77,7 @@ void MainWindow::on_tblVwMain_clicked(const QModelIndex &index)
 // Удаление выбранной строки(выбранного пользователя) из БД.
 void MainWindow::on_actionDeleteUser_triggered()
 {
-    if (row) {
+    if (row > -1) {
         model->removeRow(row);
 
         model = new QSqlTableModel(this, db);
