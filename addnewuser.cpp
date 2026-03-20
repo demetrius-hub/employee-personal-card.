@@ -18,6 +18,13 @@ addNewUser::addNewUser(QWidget *parent)
     // Заполнение ComboBox "Образование".
     QStringList educationList = {"Среднее общее", "Среднее профессиональное ", "Высшее образование"};
     ui->cmbBxEducation->addItems(educationList);
+
+    // Фото пользователя.
+    QPixmap pix(":/media/img/users/default4.png");
+    int w = 128;
+    int h = 128;
+
+    ui->lblAddFoto->setPixmap(pix.scaled(w, h, Qt::KeepAspectRatio));
 }
 
 addNewUser::~addNewUser()

@@ -121,7 +121,9 @@ release/qrc_res.cpp: ../../res.qrc \
 		../../img/edit_user_2.ico \
 		../../img/delete_user.ico \
 		../../img/lk.ico \
-		../../img/add_user.ico
+		../../img/add_user.ico \
+		../../img/users/default4.png \
+		../../img/users/test.png
 	C:\Qt\6.9.3\mingw_64\bin\rcc.exe -name res --no-zstd ..\..\res.qrc -o release\qrc_res.cpp
 
 compiler_moc_predefs_make_all: release/moc_predefs.h
@@ -559,6 +561,7 @@ release/moc_mainwindow.cpp: ../../mainwindow.h \
 		../../addnewuser.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QDialog \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qdialog.h \
+		../../personalcard.h \
 		release/moc_predefs.h \
 		../../../../Qt/6.9.3/mingw_64/bin/moc.exe
 	C:\Qt\6.9.3\mingw_64\bin\moc.exe $(DEFINES) --include C:/CppQt/EPC/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/release/moc_predefs.h -IC:/Qt/6.9.3/mingw_64/mkspecs/win32-g++ -IC:/CppQt/EPC -IC:/Qt/6.9.3/mingw_64/include -IC:/Qt/6.9.3/mingw_64/include/QtWidgets -IC:/Qt/6.9.3/mingw_64/include/QtGui -IC:/Qt/6.9.3/mingw_64/include/QtSql -IC:/Qt/6.9.3/mingw_64/include/QtCore -I. -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++ -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32 -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include -IC:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed -IC:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include ..\..\mainwindow.h -o release\moc_mainwindow.cpp
@@ -1010,16 +1013,29 @@ release/addnewuser.o: ../../addnewuser.cpp ../../addnewuser.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QCheckBox \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qcheckbox.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractbutton.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QComboBox \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qcombobox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qstyleoption.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qvalidator.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qregularexpression.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qslider.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractslider.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qstyle.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qtabbar.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qtabwidget.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qrubberband.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qframe.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qabstractitemmodel.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QDateEdit \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qdatetimeedit.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qtimezone.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qdatetime.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qcalendar.h \
-		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
-		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qvalidator.h \
-		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qregularexpression.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QFrame \
-		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qframe.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QGroupBox \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qgroupbox.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QHBoxLayout \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qboxlayout.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlayout.h \
@@ -1037,6 +1053,12 @@ release/addnewuser.o: ../../addnewuser.cpp ../../addnewuser.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextoption.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QPushButton \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qpushbutton.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QSpacerItem \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QSpinBox \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qspinbox.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QTextEdit \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qtextedit.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QVBoxLayout \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QMessageBox \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qmessagebox.h \
@@ -1260,6 +1282,7 @@ release/main.o: ../../main.cpp ../../mainwindow.h \
 		../../addnewuser.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QDialog \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qdialog.h \
+		../../personalcard.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QApplication \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qapplication.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QStyleFactory \
@@ -1483,6 +1506,7 @@ release/mainwindow.o: ../../mainwindow.cpp ../../mainwindow.h \
 		../../addnewuser.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QDialog \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qdialog.h \
+		../../personalcard.h \
 		ui_mainwindow.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/QVariant \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/QAction \
@@ -1725,7 +1749,36 @@ release/personalcard.o: ../../personalcard.cpp ../../personalcard.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qinputmethod.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/qlocale.h \
 		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qguiapplication_platform.h \
-		ui_personalcard.h
+		ui_personalcard.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtCore/QVariant \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QApplication \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qapplication.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QFormLayout \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qformlayout.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QLayout \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlayout.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlayoutitem.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qboxlayout.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qgridlayout.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QFrame \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qframe.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QHBoxLayout \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QLabel \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qlabel.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qpicture.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextdocument.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QPushButton \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qpushbutton.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractbutton.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QSpacerItem \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QTextEdit \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qtextedit.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextoption.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextcursor.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qtextformat.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtGui/qpen.h \
+		../../../../../../Qt/6.9.3/mingw_64/include/QtWidgets/QVBoxLayout
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o release\personalcard.o ..\..\personalcard.cpp
 
 release/qrc_res.o: release/qrc_res.cpp 
