@@ -56,6 +56,8 @@ public:
     QTextEdit *textEdit;
     QFrame *line_2;
     QHBoxLayout *horizontalLayout_4;
+    QPushButton *pushButton_3;
+    QPushButton *pushButton_4;
     QPushButton *pushButton_2;
     QPushButton *pushButton;
 
@@ -250,6 +252,16 @@ public:
 
         horizontalLayout_4 = new QHBoxLayout();
         horizontalLayout_4->setObjectName("horizontalLayout_4");
+        pushButton_3 = new QPushButton(personalcard);
+        pushButton_3->setObjectName("pushButton_3");
+
+        horizontalLayout_4->addWidget(pushButton_3);
+
+        pushButton_4 = new QPushButton(personalcard);
+        pushButton_4->setObjectName("pushButton_4");
+
+        horizontalLayout_4->addWidget(pushButton_4);
+
         pushButton_2 = new QPushButton(personalcard);
         pushButton_2->setObjectName("pushButton_2");
         pushButton_2->setFocusPolicy(Qt::FocusPolicy::StrongFocus);
@@ -294,6 +306,8 @@ public:
         lblLksItem9->setText(QCoreApplication::translate("personalcard", "\320\241\320\276\321\206\321\201\320\265\321\202\320\270:", nullptr));
         lblLksSoc->setText(QCoreApplication::translate("personalcard", "@ignat", nullptr));
         label->setText(QCoreApplication::translate("personalcard", "\320\245\320\260\321\200\320\260\320\272\321\202\320\265\321\200\320\270\321\201\321\202\320\270\320\272\320\260:", nullptr));
+        pushButton_3->setText(QCoreApplication::translate("personalcard", "\320\240\320\260\321\201\320\277\320\265\321\207\320\260\321\202\320\260\321\202\321\214", nullptr));
+        pushButton_4->setText(QCoreApplication::translate("personalcard", "\320\236\321\202\320\277\321\200\320\260\320\262\320\270\321\202\321\214", nullptr));
         pushButton_2->setText(QCoreApplication::translate("personalcard", "\320\255\320\272\321\201\320\277\320\276\321\200\321\202\320\270\321\200\320\276\320\262\320\260\321\202\321\214", nullptr));
         pushButton->setText(QCoreApplication::translate("personalcard", "\320\227\320\260\320\272\321\200\321\213\321\202\321\214", nullptr));
     } // retranslateUi

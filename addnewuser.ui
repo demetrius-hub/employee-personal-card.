@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>449</width>
-    <height>574</height>
+    <height>600</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -89,7 +89,7 @@
         <item>
          <widget class="QLineEdit" name="lnEdtPhone">
           <property name="focusPolicy">
-           <enum>Qt::FocusPolicy::NoFocus</enum>
+           <enum>Qt::FocusPolicy::StrongFocus</enum>
           </property>
           <property name="maxLength">
            <number>16</number>
@@ -105,7 +105,7 @@
         <item>
          <widget class="QLineEdit" name="lnEdtEmail">
           <property name="focusPolicy">
-           <enum>Qt::FocusPolicy::NoFocus</enum>
+           <enum>Qt::FocusPolicy::StrongFocus</enum>
           </property>
           <property name="maxLength">
            <number>64</number>
@@ -118,7 +118,7 @@
         <item>
          <widget class="QLineEdit" name="lnEdtAddress">
           <property name="focusPolicy">
-           <enum>Qt::FocusPolicy::NoFocus</enum>
+           <enum>Qt::FocusPolicy::StrongFocus</enum>
           </property>
           <property name="maxLength">
            <number>64</number>
@@ -129,7 +129,17 @@
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="pushButton">
+         <widget class="QLineEdit" name="lnEdtSoc">
+          <property name="maxLength">
+           <number>64</number>
+          </property>
+          <property name="placeholderText">
+           <string>Соцсети</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pshBtnAddFoto">
           <property name="text">
            <string>Добавить фото</string>
           </property>

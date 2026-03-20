@@ -40,7 +40,8 @@ public:
     QLineEdit *lnEdtPhone;
     QLineEdit *lnEdtEmail;
     QLineEdit *lnEdtAddress;
-    QPushButton *pushButton;
+    QLineEdit *lnEdtSoc;
+    QPushButton *pshBtnAddFoto;
     QSpacerItem *horizontalSpacer;
     QComboBox *cmbBxEducation;
     QLineEdit *lnEdtPost;
@@ -61,7 +62,7 @@ public:
     {
         if (addNewUser->objectName().isEmpty())
             addNewUser->setObjectName("addNewUser");
-        addNewUser->resize(449, 574);
+        addNewUser->resize(449, 600);
         verticalLayout = new QVBoxLayout(addNewUser);
         verticalLayout->setObjectName("verticalLayout");
         horizontalLayout_6 = new QHBoxLayout();
@@ -103,7 +104,7 @@ public:
 
         lnEdtPhone = new QLineEdit(groupBox);
         lnEdtPhone->setObjectName("lnEdtPhone");
-        lnEdtPhone->setFocusPolicy(Qt::FocusPolicy::NoFocus);
+        lnEdtPhone->setFocusPolicy(Qt::FocusPolicy::StrongFocus);
         lnEdtPhone->setMaxLength(16);
         lnEdtPhone->setClearButtonEnabled(false);
 
@@ -111,22 +112,28 @@ public:
 
         lnEdtEmail = new QLineEdit(groupBox);
         lnEdtEmail->setObjectName("lnEdtEmail");
-        lnEdtEmail->setFocusPolicy(Qt::FocusPolicy::NoFocus);
+        lnEdtEmail->setFocusPolicy(Qt::FocusPolicy::StrongFocus);
         lnEdtEmail->setMaxLength(64);
 
         verticalLayout_3->addWidget(lnEdtEmail);
 
         lnEdtAddress = new QLineEdit(groupBox);
         lnEdtAddress->setObjectName("lnEdtAddress");
-        lnEdtAddress->setFocusPolicy(Qt::FocusPolicy::NoFocus);
+        lnEdtAddress->setFocusPolicy(Qt::FocusPolicy::StrongFocus);
         lnEdtAddress->setMaxLength(64);
 
         verticalLayout_3->addWidget(lnEdtAddress);
 
-        pushButton = new QPushButton(groupBox);
-        pushButton->setObjectName("pushButton");
+        lnEdtSoc = new QLineEdit(groupBox);
+        lnEdtSoc->setObjectName("lnEdtSoc");
+        lnEdtSoc->setMaxLength(64);
 
-        verticalLayout_3->addWidget(pushButton);
+        verticalLayout_3->addWidget(lnEdtSoc);
+
+        pshBtnAddFoto = new QPushButton(groupBox);
+        pshBtnAddFoto->setObjectName("pshBtnAddFoto");
+
+        verticalLayout_3->addWidget(pshBtnAddFoto);
 
 
         horizontalLayout_6->addWidget(groupBox);
@@ -235,7 +242,8 @@ public:
         lnEdtPhone->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\235\320\276\320\274\320\265\321\200 \321\202\320\265\320\273\320\265\321\204\320\276\320\275\320\260", nullptr));
         lnEdtEmail->setPlaceholderText(QCoreApplication::translate("addNewUser", "Email", nullptr));
         lnEdtAddress->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\220\320\264\321\200\320\265\321\201", nullptr));
-        pushButton->setText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\261\320\260\320\262\320\270\321\202\321\214 \321\204\320\276\321\202\320\276", nullptr));
+        lnEdtSoc->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\241\320\276\321\206\321\201\320\265\321\202\320\270", nullptr));
+        pshBtnAddFoto->setText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\261\320\260\320\262\320\270\321\202\321\214 \321\204\320\276\321\202\320\276", nullptr));
         cmbBxEducation->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\236\320\261\321\200\320\260\320\267\320\276\320\262\320\260\320\275\320\270\320\265", nullptr));
         lnEdtPost->setPlaceholderText(QCoreApplication::translate("addNewUser", "\320\224\320\276\320\273\320\266\320\275\320\276\321\201\321\202\321\214", nullptr));
         chckBxHired->setText(QCoreApplication::translate("addNewUser", "\320\237\321\200\320\270\320\275\321\217\321\202 \320\275\320\260 \321\200\320\260\320\261\320\276\321\202\321\203", nullptr));

@@ -36,6 +36,7 @@ void addNewUser::on_pshBttnClrFrmAddNewUser_clicked()
     ui->chckBxHired->setChecked(false);
     ui->txtEdtCharacteristic->setText("");
     ui->cmbBxEducation->clear();
+    ui->lnEdtSoc->setText("");
 }
 
 // Установка галочки "Принят на работу" и соответствующая активация виджета даты трудоустройства.
@@ -77,6 +78,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
             phoneNum = ui->lnEdtPhone->text(),
             characteristicTxt = ui->txtEdtCharacteristic->toPlainText(),
             getEducation = ui->cmbBxEducation->currentText(),
+            getSoc = ui->lnEdtSoc->text(),
             dateString = "",
             status = "0";
 
@@ -86,7 +88,7 @@ void addNewUser::on_pshBttnFrmAddNewUser_clicked()
             dateString = getDate.toString("dd.MM.yyyy");
         }
 
-        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `age`, `email`, `address`, `phone_number`, `post`, `date_employment`, `education`, `characteristic`, `status`) VALUES (NULL, '" + fullName + "', '" + ageUser + "', '" + emailEd + "', '" + adresEd + "', '" + phoneNum + "', '" + postEd + "', '" + dateString + "', '" + getEducation + "', '" + characteristicTxt + "', " + status + ")");
+        queryAdd->exec("INSERT INTO `users` (`id`, `full_name`, `age`, `email`, `address`, `phone_number`, `soc`, `post`, `date_employment`, `education`, `characteristic`, `status`) VALUES (NULL, '" + fullName + "', '" + ageUser + "', '" + emailEd + "', '" + adresEd + "', '" + phoneNum + "', '" + getSoc + "', '" + postEd + "', '" + dateString + "', '" + getEducation + "', '" + characteristicTxt + "', " + status + ")");
 
         addNewUser::close();
     }
